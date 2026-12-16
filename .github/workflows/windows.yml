@@ -9,8 +9,8 @@ permissions:
   contents: read
 
 env:
-  # The same toolchain mirrord builds this crate with (`PINNED_NIGHTLY` there), as stork pins it.
-  RUST_TOOLCHAIN: nightly-2026-08-13
+  # The same toolchain mirrord builds this crate with (`rust-toolchain.toml` there), as stork pins it.
+  RUST_TOOLCHAIN: 1.100.1
   # The real-binary tests must run, not skip, when `dotnet` is missing.
   DOTNOT_REQUIRE_DOTNET: "1"
 
